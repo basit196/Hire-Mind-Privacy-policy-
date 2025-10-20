@@ -1,1 +1,0 @@
-# Hire-Mind-Privacy-policy-
